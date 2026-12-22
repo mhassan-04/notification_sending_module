@@ -1,0 +1,51 @@
+{
+  "name": "@vision71/notification-module",
+  "version": "0.1.0",
+  "description": "Reusable, privacy-safe notification sending module for Vision71 Node.js services",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "example": "tsc -p tsconfig.examples.json && node dist-examples/examples/sample-app.js",
+    "preview": "tsc -p tsconfig.examples.json && node dist-examples/examples/render-previews.js"
+  },
+  "keywords": [
+    "vision71",
+    "notifications",
+    "email",
+    "idempotency",
+    "templates"
+  ],
+  "license": "UNLICENSED",
+  "private": true,
+  "peerDependencies": {
+    "mongodb": "^6.0.0"
+  },
+  "peerDependenciesMeta": {
+    "mongodb": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "mongodb": "^6.12.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
