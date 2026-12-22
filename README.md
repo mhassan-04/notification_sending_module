@@ -68,9 +68,17 @@ tests/
 
 ### 1. Install & Build
 
+For local development inside this repository:
+
 ```bash
 npm install
 npm run build
+```
+
+To plug this module into another Vision71 Node.js repository directly from Git (the `"prepare"` script builds `dist/` automatically on install):
+
+```bash
+npm install git+https://github.com/mhassan-04/notification_sending_module.git
 ```
 
 ### 2. Run Automated Tests
